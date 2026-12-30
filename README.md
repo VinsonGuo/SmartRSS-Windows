@@ -1,16 +1,34 @@
 # SmartRSS-Windows
 
-This is the download repository for the Windows version of SmartRSS
+SmartRSS for Windows is now officially available on the **Microsoft Store** and via **winget**. Existing users on the portable GitHub Releases build are recommended to switch to one of these official channels for automatic updates and a cleaner install/uninstall experience.
 
-* [💻 Download for Windows](https://github.com/VinsonGuo/SmartRSS-Windows/releases)
-* [🍎 Download for iOS](https://apps.apple.com/app/smartrss-ai-rss-reader/id6749771900)
+* [💻 Download for Windows (Microsoft Store)](https://apps.microsoft.com/detail/9n4b5dxrkrm7)
+* [🍎 Download for iOS/macOS](https://apps.apple.com/app/smartrss-ai-rss-reader/id6749771900)
 * [🤖 Download for Android](https://play.google.com/store/apps/details?id=com.vinsonguo.flutter_rss_reader)
 * [💻 Download for Linux](https://github.com/VinsonGuo/SmartRSS-Linux/releases)
 
-## Run
+## Installation (Recommended)
 
-1. unzip the 'Release.zip'
-2. open 'Release' folder, and then double click 'SmartRSS.exe'
+### Option 1: Microsoft Store
+
+Install directly from the [Microsoft Store](https://apps.microsoft.com/detail/9n4b5dxrkrm7) to receive automatic background updates.
+
+### Option 2: winget (Windows Package Manager)
+
+Run the following command in PowerShell or Command Prompt:
+
+```powershell
+winget install --id 9N4B5DXRKRM7 --source msstore
+```
+
+> **Switching from GitHub Releases?** We recommend migrating to the Microsoft Store or `winget` version so you no longer need to manually download and extract updates. Before switching, you can back up your subscriptions and settings via **Settings → Import & Export**.
+
+## Portable Build (GitHub Releases)
+
+If you still prefer the manual portable archive from [GitHub Releases](https://github.com/VinsonGuo/SmartRSS-Windows/releases):
+
+1. Unzip `Release.zip`
+2. Open the `Release` folder and double-click `SmartRSS.exe`
 
 ## Release RSS feed
 
